@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.7.1
+## Current test release: v2.8.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.1.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.0.zip).
 
-Existing v2.7 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.7.1 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.0 compact settings, next-line sizing and preview corrections
+
+- Instrumental gaps and intros no longer show an isolated upcoming lyric or empty karaoke panel. Current lyrics still appear at the configured lead time.
+- Main and upcoming font requests now allocate caption row heights proportionally. The panel expands within existing screen caps. Extremely dense phrases and multi-harmony displays still may require font fitting.
+- Smaller native Vocal+ dialog rows and button text, less spacing, no preview on the home category page. Relevant submenus have a shorter sample.
+- Preview shares requested font sizes, row allocation and fit with the actual renderer; native font sizing and lead-time adjustment have contextual samples. Native TMP rendering and exact gameplay positioning remain approximations.
+- 316 offline regression checks passed, including 20,004 timing samples, 13,284 sizing configurations and signed update workflow. Windows fixture compilation and actual Unity behavior remain unverified.
 
 ### v2.7.1 default highlighting
 
@@ -28,6 +36,7 @@ Existing v2.7 installations are eligible to install this signed gameplay-plugin 
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.7.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.1.zip) — Smooth Fill default.
 * [v2.7.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.0.zip) — harmony styling, font choices, smart fitting and smooth highlighting.
 * [v2.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.6.0.zip) — singer profiles, presets, live preview and tracking.
 * [v2.5.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.5.0.zip) — lyric customization.

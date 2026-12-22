@@ -2,11 +2,17 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.7.0
+## Current test release: v2.7.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.1.zip).
 
-Existing v2.6 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.7 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.7.1 default highlighting
+
+- Smooth Fill is now the default. Existing profiles using Active Syllable (the former default) migrate once on load. Earlier releases cannot distinguish deliberately selected Active Syllable from the old default; select it again if desired.
+- Other highlight styles and saved presets are preserved. Shadows remain the default karaoke text effect; outline and separate pitch/harmony effect settings are unchanged.
+- 301 offline regression checks passed, including default migration and signed update models. Windows/Unity visual behavior remains unverified.
 
 ### v2.7 harmony styles, additional typefaces, smart fitting and smooth highlighting
 
@@ -22,6 +28,7 @@ Existing v2.6 installations are eligible to install this signed gameplay-plugin 
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.7.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.0.zip) — harmony styling, font choices, smart fitting and smooth highlighting.
 * [v2.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.6.0.zip) — singer profiles, presets, live preview and tracking.
 * [v2.5.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.5.0.zip) — lyric customization.
 * [v2.4.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.4.0.zip) — native adapter updates.

@@ -1,22 +1,23 @@
 # VocalPlus-Releases
 Automatic releases and updates for YARG Vocal+
 
-## Current test release: v1.7.0
+## Current test release: v1.8.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.7.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.8.0.zip).
 
-Extract the complete ZIP and run Setup.cmd once on Windows. Read the included README and setup confirmation before proceeding. Launch Nightly using the official YARC Launcher afterwards. Vocal+ checks for signed upgrades in the background and applies a newer valid release when YARG and YARC are closed.
+Close YARG and the official YARC Launcher completely, extract the full ZIP, and run Setup.cmd once. If v1.7 stopped at "Unexpected official metadata source or executable", simply retry using this full package. Do not edit the official launcher settings manually. Setup reuses a compatible existing loader and preserves Vocal+ settings.
 
-### v1.7 changes
-* Checks the feed every 30 minutes after success; retries failures after five minutes.
-* Handles HTTP 304, cache drift, stale feeds, same-version content conflicts, and crowded download folders.
-* Honors feed opt-out for cached remote candidates. Rechecks installed version under the setup lock to avoid concurrent downgrade; defers on transient lock contention.
-* Current reference: official Nightly b4522 and YARC Launcher v1.3.0. No gameplay or gate-protocol changes.
+### v1.8 first-install compatibility fix
+A real b4522 installation exposed an official root-relative executable spelling: `./YARG.exe`. The install gate, adapter and recovery checks now recognize this, `YARG.exe`, and the equivalent Windows dot-backslash spelling. All other executable paths remain rejected. The exact original spelling is stored for removal. Gameplay and scoring are unchanged.
 
-## Release feed
+### Release trust rotation
+The previous development signing key is no longer available. With the maintainer's approval, v1.8 is signed by a replacement RSA-3072 key with a private recovery backup. A one-time manual installation of v1.8 is required; existing v1.7 clients cannot automatically authenticate a new signer. The old feed remains unchanged and the exact old default is migrated during manual setup. Custom feeds and explicit opt-outs are preserved.
 
-The stable HTTPS endpoint is [latest.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest.zip.b64). It contains a base64-encoded signed ZIP. The client verifies the pinned RSA signature and exact file hashes before accepting an upgrade; [latest.sha256.txt](latest.sha256.txt) is provided for independent download verification. Releases are immutable by version; do not replace signed bytes without incrementing the version. The private signing key is not published.
+## Current release feed (v1.8+)
+[latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains a base64-encoded signed ZIP. The installed client verifies the pinned signature and complete file hashes before accepting upgrades. [latest-v2.sha256.txt](latest-v2.sha256.txt) provides independent download verification. Future releases on this feed must preserve the signing key and increment the version. No private signing key is published.
 
-The v1.6 hosted payload was fetched and verified before building v1.7. v1.7 passed independent signature, real local HTTPS, cache, update-selection, and recovery models. Official launcher source comparison and existing b4522 managed runtime/signature checks passed. Windows PowerShell, actual Unity gameplay and real official-launcher/Nightly updates have not been validated end to end. Experimental software; unknown or incompatible changes fail closed where the gate remains bound.
+The path regression, source parity, signed ZIP, local HTTPS, same-key update model, cross-key rejection and recovery models passed. Windows self-tests are included; the actual corrected Windows setup and launcher/game activation remain to be confirmed.
 
-Previous installer: [v1.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.6.0.zip).
+Legacy releases:
+* [v1.7.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.7.0.zip), old feed: [latest.zip.b64](latest.zip.b64)
+* [v1.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.6.0.zip)

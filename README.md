@@ -2,27 +2,27 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.6.0
+## Current test release: v2.7.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.6.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.0.zip).
 
-Existing v2.5 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.6 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
 
-### v2.6 singer profiles, appearance presets and preview
+### v2.7 harmony styles, additional typefaces, smart fitting and smooth highlighting
 
-- Each saved YARG singer profile has independent Vocal+ settings, keyed by the profile UUID; first use inherits Default. The game profile documents are untouched.
-- Automatically selects the owner of the vocal highway when a song begins. Shared harmony highways retain one visual style; the other singers' saved settings are not overwritten.
-- Choose a singer when editing in the main menu. Quick settings edit the current song's singer.
-- Save, apply, rename, overwrite and delete named appearance presets; applying a preset copies its settings to the selected singer only.
-- Animated appearance preview in the in-game settings, using an original sample phrase and the gameplay styling helpers.
-- Independent letter spacing controls for main lyrics, upcoming lyrics and pitch labels (-10% to +35%); complex scripts retain native text shaping.
-- 242 offline regression assertions passed, including profile isolation, 300 tracking configurations, signed package verification and update workflow models. C# fixture and plugin compilation run at installation; real Windows/YARG gameplay and menu rendering are not verified here.
+- Independent H2 and H3 chart harmony styles for Hybrid and Full karaoke captions. Each inherits the main appearance by default, or sets separate colors, font, weights, effects, relative size and spacing. Stored with the highway owner's singer profile and saved presets; not microphone-to-singer routing. Native merged lyric parts stay merged.
+- 24 selectable typefaces including Game default, with a safe fallback for missing fonts.
+- Smart wrap fits long phrases to available width and height; Single line and Classic fit alternatives. Extremely dense captions can still be small or clipped at the minimum font size.
+- Smooth fill progressively colors letters within a syllable; Smooth syllable softly transitions the whole syllable. Complex scripts retain whole-syllable shaping. Both follow YARG visual time, not wall-clock timing. Existing highlighting styles are preserved.
+- Selecting a harmony part previews that style; short and long sample phrases are available.
+- 289 offline regression assertions passed, including 4,000 fit geometry configurations, 4,800 smooth-fill frames, profile/preset isolation, and signed update workflow. No gate or signing-key changes. C# fixtures and plugin compilation run at installation; real Windows/Unity gameplay remains unverified.
 
 ## Current release feed (v1.8+)
 
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.6.0.zip) — singer profiles, presets, live preview and tracking.
 * [v2.5.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.5.0.zip) — lyric customization.
 * [v2.4.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.4.0.zip) — native adapter updates.
 * [v2.3.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.3.0.zip) — live gate policy upgrades.

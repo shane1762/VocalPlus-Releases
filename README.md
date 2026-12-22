@@ -1,27 +1,27 @@
 # VocalPlus-Releases
 Automatic releases and updates for YARG Vocal+
 
-## Current test release: v2.0.0
+## Current test release: v2.1.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.0.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.1.0.zip).
 
-Existing v1.8+ installations automatically upgrade through the epoch-2 feed when YARG and the official YARC Launcher are closed. Fresh installations: extract the full ZIP and run Setup.cmd once. The signing key and gameplay compatibility baseline are unchanged.
+Existing v1.8+ installations automatically upgrade through the epoch-2 feed when YARG and the official YARC Launcher are closed. Fresh installations: extract the full ZIP and run Setup.cmd once. The release signing key and gameplay compatibility baseline are unchanged.
 
-### v2.0 verified update notifications
+### v2.1 launcher-open update check
 
-- A verified upgrade requests a native Windows desktop notification: **Vocal+ updated** / Version X.Y.Z is installed and verified. Launch YARG normally.
-- The notification is dispatched by the incoming setup, including the first upgrade from v1.8 or v1.9. No manual setup is required.
-- Detached notification process, durable completion receipt, exclusive worker lock, duplicate suppression, and bounded retries. Normal Windows notification and Focus settings are respected.
-- Notification status is included in diagnostics. A shell notification failure never changes installation success.
-- The v1.9 gameplay plugin and existing Nightly launch gate are unchanged.
+- The existing watcher observes official launcher process startup and detectable window reopen from the tray. A launcher-open event immediately revalidates the signed feed, bypassing the 30-minute local polling throttle, while retaining conditional HTTPS requests.
+- Busy updater requests are coalesced; a transition to both launcher and game closed immediately wakes the updater to process a queued release.
+- No changes to the official launcher, executable, shortcuts, gameplay plugin, or launch gate. Remote HTTPS does not block game launch. A release found while YARC is open installs automatically in the next safe closed window.
+- v2.0 completion notifications remain unchanged.
 
-Offline policy, release signatures, HTTPS delivery, update/rollback, and launch-gate regression models passed. Windows policy fixture tests are included in setup. Actual Windows desktop notification appearance remains to be confirmed.
+Offline process-transition and scheduling models, actual local HTTPS conditional revalidation, signed update and rollback, and launch-gate regression models passed. Windows fixture tests are included in setup. Actual Windows process detection and notification appearance remain to be confirmed.
 
 ## Current release feed (v1.8+)
 
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains a base64-encoded signed ZIP. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. The installed client checks the pinned signature and all file hashes. Only v1.8+ can authenticate this feed with the epoch-2 key; the old feed remains unchanged.
 
 Previous versions:
+* [v2.0.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.0.0.zip) — verified update notification.
 * [v1.9.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.9.0.zip) — Hybrid visual repair.
 * [v1.8.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.8.0.zip) — first-install path fix and one-time trust bootstrap.
 * [v1.7.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v1.7.0.zip), old feed: [latest.zip.b64](latest.zip.b64)

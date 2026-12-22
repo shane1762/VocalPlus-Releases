@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.0
+## Current test release: v2.8.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.1.zip).
 
-Existing v2.7.1 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.1 centered menu labels and matching harmony lyrics
+
+- Vertically and horizontally center compact native button labels after layout, remove inherited offsets and margins, and use bounded autosizing within the actual row.
+- Merge coincident harmony captions with matching current and visible upcoming lyrics by default, retaining distinct lyrics and staggered entrances. The first matching part supplies the displayed style. Toggle Merge matching harmony lyrics off to retain separate styles. Native chart notes and scoring are untouched.
+- Collapse coincident matching custom Hybrid pitch labels. Explicitly enabled native highway lyrics are still native rendering; disable Keep native lyric lanes in Hybrid to remove that extra presentation.
+- 330 offline regression checks passed, including 108 nested row geometries, harmony matching, and signed update workflow. Actual Unity rendering remains unverified.
 
 ### v2.8.0 compact settings, next-line sizing and preview corrections
 
@@ -36,6 +43,7 @@ Existing v2.7.1 installations are eligible to install this signed gameplay-plugi
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.8.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.0.zip) — compact settings, upcoming font sizing and preview.
 * [v2.7.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.1.zip) — Smooth Fill default.
 * [v2.7.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.0.zip) — harmony styling, font choices, smart fitting and smooth highlighting.
 * [v2.6.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.6.0.zip) — singer profiles, presets, live preview and tracking.

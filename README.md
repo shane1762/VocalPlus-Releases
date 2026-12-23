@@ -2,17 +2,24 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.2
+## Current test release: v2.8.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.2.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.3.zip).
 
-Existing v2.8.1 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.2 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.3 live font sizing
+
+- Native scrolling, static and held static lyric size changes refresh existing and newly spawned pooled text after saving from the in-game menu. Karaoke, upcoming, pitch-label and harmony sizes continue applying live.
+- During a loaded song, larger native glyphs fit horizontally within premeasured lyric space, without changing chart timing or scoring. Shrinking is proportional. The next song measures natural glyph proportions at the new size.
+- Removed next-song labels from native size controls; existing profile settings and verified save receipts remain intact.
+- 359 offline regression checks passed, including 676 native size combinations, pooled reuse and the signed update workflow. Actual Windows/Unity rendering and font changes during gameplay still need confirmation.
 
 ### v2.8.2 verified settings persistence
 
 - Green SAVED receipt names the singer profile and local save time only after reading back the actual config file. Red NOT SAVED indicates a write or verification failure.
 - Every appearance change autosaves; Save settings now allows explicit confirmation or retry. Failed saves retain in-memory edits and prevent silent reload or profile switch.
-- Main menu remembers the last singer profile. Default remains independent; native scrolling/static sizes still apply on the next song.
+- Main menu remembers the last singer profile. Default remains independent; native scrolling/static sizes became live in v2.8.3.
 - 346 offline regression checks passed; actual Windows/Unity rendering and the original intermittent report require in-game confirmation.
 
 ### v2.8.1 centered menu labels and matching harmony lyrics
@@ -50,6 +57,7 @@ Existing v2.8.1 installations are eligible to install this signed gameplay-plugi
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.8.2](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.2.zip) — verified profile settings saves.
 * [v2.8.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.1.zip) — row alignment and matching harmony lyrics.
 * [v2.8.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.0.zip) — compact settings, upcoming font sizing and preview.
 * [v2.7.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.7.1.zip) — Smooth Fill default.

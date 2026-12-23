@@ -2,16 +2,23 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.3
+## Current test release: v2.8.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.3.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.4.zip).
 
-Existing v2.8.2 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.3 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.4 proportional native lyric reflow
+
+- Remove horizontal compression; native text grows proportionally during the current song. Project actual lyric bounds into the vocal camera and spread overlapping neighbors in each visual row, anchored to the current lyric where possible.
+- Only visual TMP child positions are shifted. Original positions are restored before each new layout, reuse and song change. Scoring, note timing and native width caches are unchanged. Gameplay-root text is not repositioned.
+- Very dense lyrics can extend beyond the highway; upcoming visual positions may shift at phrase boundaries. No setting migration or gate changes.
+- 365 offline checks passed, including 3,952 interval configurations and the signed update workflow. In-game Windows/Unity behavior still requires confirmation.
 
 ### v2.8.3 live font sizing
 
 - Native scrolling, static and held static lyric size changes refresh existing and newly spawned pooled text after saving from the in-game menu. Karaoke, upcoming, pitch-label and harmony sizes continue applying live.
-- During a loaded song, larger native glyphs fit horizontally within premeasured lyric space, without changing chart timing or scoring. Shrinking is proportional. The next song measures natural glyph proportions at the new size.
+- That release used horizontal compression for mid-song enlargement; v2.8.4 replaces it with proportional visual reflow.
 - Removed next-song labels from native size controls; existing profile settings and verified save receipts remain intact.
 - 359 offline regression checks passed, including 676 native size combinations, pooled reuse and the signed update workflow. Actual Windows/Unity rendering and font changes during gameplay still need confirmation.
 
@@ -57,6 +64,7 @@ Existing v2.8.2 installations are eligible to install this signed gameplay-plugi
 [latest-v2.zip.b64](https://raw.githubusercontent.com/shane1762/VocalPlus-Releases/main/latest-v2.zip.b64) contains the signed ZIP in base64. [latest-v2.sha256.txt](latest-v2.sha256.txt) contains its decoded SHA-256. Existing epoch-2 signing key, native gate, and legacy feed unchanged.
 
 Previous releases:
+* [v2.8.3](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.3.zip) — live native font sizing.
 * [v2.8.2](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.2.zip) — verified profile settings saves.
 * [v2.8.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.1.zip) — row alignment and matching harmony lyrics.
 * [v2.8.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.0.zip) — compact settings, upcoming font sizing and preview.

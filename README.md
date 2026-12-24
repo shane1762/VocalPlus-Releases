@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.9.0
+## Current test release: v2.9.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.1.zip).
 
-Existing v2.8.9 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.9.0 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.1 device dashboard and individual player setup
+
+- Main settings > Vocal+ > Device dashboard and input testers: assigned devices, connection status, saved calibration, live raw controller buttons/axes/hit counts and last mapped menu action. Start exits the controller tester.
+- Live microphone meters show RMS and peak dBFS, quiet/no-frame and near-clipping indicators. No recordings saved; release only dashboard-owned capture on exit.
+- During song setup, Start on an eligible instrument opens individual player controls. Up/down chooses the player, left/right changes the available difficulty, Green toggles Ready, Red/Start exits. Native readiness restrictions still apply. Replaces the old microphone-only Start shortcut.
+- All 23 offline suites passed, including independent dashboard/event/capture-ownership and player-selection models and existing signed update tests. Actual Windows compilation, Unity display and physical controllers/microphones remain unverified. Previous plugin retained if compilation fails.
 
 ### v2.9.0 calibration reliability refinement
 

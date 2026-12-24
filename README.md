@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.6
+## Current test release: v2.8.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.6.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.7.zip).
 
-Existing v2.8.5 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.6 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.7 profile calibration and microphone diagnostics
+
+- Separate audio and video preferences for each named profile. Automatically use a solo player's stored offsets through the native SongRunner clock. Multiplayer has one shared physical audio/video clock; designate a timing owner or use the native global values. Existing global YARG settings and native calibration/replay code are not overwritten.
+- Audio/video tap tests offer a recommended profile value with explicit confirmation and a durable undo. Combined audible ticks and a visual flash allow adjustment in 10 ms steps; mark aligned, review, and confirm.
+- Native microphone loopback test for each assigned mic, measured using BASS detector timestamps. Silent monitoring required: turn off software and hardware direct monitoring, place a mic by a speaker, then start. Save stable loopback measurements independently by profile and endpoint/channel. Reports the audio path plus mic capture/detection, not pure mic latency. Single-mic profiles can confirm a suggested native input offset and undo it; multiple mics can be tested separately, not given independent scoring clocks. No audio is recorded to disk.
+- Offline owner/fallback, persistence/undo, recommendation, loopback and previous regression models passed, including 1,000 randomized timestamp scenarios and signed update/rollback tests. Live Windows/Unity compilation, device behavior and actual sync accuracy are pending. The updater compiles before transactional gameplay replacement.
 
 ### v2.8.6 favorites and calibration tests
 

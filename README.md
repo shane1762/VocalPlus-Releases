@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.9
+## Current test release: v2.9.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.9.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.0.zip).
 
-Existing v2.8.8 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.9 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.0 calibration reliability refinement
+
+- Instrument tests arm on a deliberate controller press; exclude that press, stale events and count-in. Silent video uses the input system clock and samples the visual position during repaint. Show live early/late timing.
+- Separate solo and joined-band verification, using the same shared clock owner resolution as gameplay, including auto and hardware calibration precedence. Calculate residual around the expected beat to avoid whole-beat aliasing from large saved offsets. Periodic tests cannot uniquely identify a residual exceeding half a beat.
+- Keep a fixed hit line; abort rather than save a clipped highway test. Show previous/new values and save timestamps, retain test results on failed saves, and prevent mouse fallback for disconnected named instrument profiles. Log applied instrument correction once per player.
+- All 22 offline suites passed, including 10,000 shifted-beat cases, 2,000 shared-clock cases, signed archive and rollback models. Windows/Unity live compilation, physical timing and controller behavior remain unverified. Existing calibration files, trust key and launch gate unchanged.
 
 ### v2.8.9 instrument calibration and silent video highway
 

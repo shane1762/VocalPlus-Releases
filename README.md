@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.7
+## Current test release: v2.8.8
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.7.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.8.zip).
 
-Existing v2.8.6 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.7 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.8 automatic mic compensation and controller ready
+
+- Automatically apply saved stable loopback calibration by singer profile and microphone endpoint/channel, including separately packed microphones sharing a vocal player. Subtract existing native audio and profile compensation rather than adding it twice. Prefer the profile measurement; a matching stable endpoint can reuse its previous calibration. Unknown or uncalibrated devices use native timing.
+- A bounded vocal-only scoring buffer preserves corrected timestamp order for multiple microphones. It adds 120 ms plus the largest positive correction to vocal scoring evaluation while active; audio, monitor and highway clocks are unchanged. Practice, replay and non-1x playback opt out.
+- Press Start on a joined instrument at song setup to ready eligible connected vocal cards. Native eligibility checks remain active, and the instrument's own Ready remains independent. Both options default on and can be disabled under Audio / video calibration tests.
+- All 20 offline test suites passed, including 1,000 randomized 3-mic timing scenarios and signed update workflow. Exact Nightly source was audited; live Windows compilation, physical latency, controller navigation and actual scoring behavior are not yet verified. The installer retains the previous plugin on compile failure.
 
 ### v2.8.7 profile calibration and microphone diagnostics
 

@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.8
+## Current test release: v2.8.9
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.8.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.9.zip).
 
-Existing v2.8.7 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.8 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.9 instrument calibration and silent video highway
+
+- Instrument tests use the installed native calibration music, 80 BPM ticks, event timestamps, native 50 ms audio spacing filter and nearest-beat median. A silent one-lane green note highway replaces flashing video calibration. Menu music is temporarily muted and restored. Combined preview uses the saved solo audio/video offsets, and reports a residual without modifying them.
+- Store confirmed measurements and their date, count and variation independently by profile and controller fingerprint, with reset and undo. Require one uniquely identifiable attached controller; native menu/gameplay aggregates inputs without source identity. Serial-less identical hardware swapped one at a time cannot be reliably distinguished.
+- Use instrument audio/video preferences for a solo or designated shared timing owner, retaining native automatic and hardware calibration precedence. Replace the native input offset with the audio measurement minus actual shared audio calibration for ordinary live 1x instrumental play. Replay, practice, ambiguous devices and uncalibrated devices retain native input timing. Video-only measurements do not claim to isolate controller latency.
+- All 21 offline suites passed, including 5,000 randomized clock and correction cases, 1,000 native audio timestamp cases, signed package and update/rollback verification. Actual Windows compilation, controller bindings, Unity layout, physical latency and menu audio silence require live confirmation. The updater compiles before replacing the existing plugin.
 
 ### v2.8.8 automatic mic compensation and controller ready
 

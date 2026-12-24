@@ -2,11 +2,17 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.8.5
+## Current test release: v2.8.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.5.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.8.6.zip).
 
-Existing v2.8.4 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.8.5 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.8.6 favorites and calibration tests
+
+- Native Favorites Only ON/OFF row at the top of the normal music library, with a separately persisted preference. Existing favorite songs, native search and filters stay intact.
+- Vocal+ settings > Audio / video calibration tests: display YARG's global audio and video and the selected singer profile's input offset. Audio uses the installed YARG calibration ticks; video uses a silent flashing button. Collect taps, view median, variability, and estimated residual. No automatic changes to any offset.
+- Offline filter/persistence/tap models, prior lyric regression checks, signed package and local HTTPS delivery/rollback tests passed. Windows compilation, live Unity UI, physical calibration timing and live official launcher operation are not independently verified; the updater compiles before transactional plugin replacement.
 
 ### v2.8.5 bounded proportional native lyric layout
 

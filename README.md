@@ -2,11 +2,17 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current recovery hotfix: v2.9.3
+## Current release: v2.9.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.3.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.4.zip).
 
-Existing v2.9.0 installations are eligible to install this signed recovery hotfix while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.4 update visibility
+
+- Automatic Windows notifications when a verified update is queued, installing, delayed, or ready after verified installation. Notifications are deduplicated by version and phase; stale progress is suppressed.
+- UpdateSettings.cmd displays the installed version and currently pending update, and Diagnostics.cmd includes progress notification status.
+- No gameplay or launch gate changes; retains v2.9.3 recovery fix. All 25 offline suites passed (538 reported checks); Windows notification visibility and live installation remain unverified. OS notification preferences may suppress notifications.
 
 ### v2.9.3 recovery hotfix
 

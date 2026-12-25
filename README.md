@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.9.1
+## Current test release: v2.9.2
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.1.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.2.zip).
 
-Existing v2.9.0 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.9.1 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.2 device diagnostics and individual setup refinement
+
+- Inventory assigned and unassigned devices using YARG's input catalog, native join rules and microphone watcher. Show connected/assigned counts, ignored devices and a live list-change notification; refresh to see newly detected rows. Test unassigned controllers without autojoining; unassigned microphones must first be assigned to use live meters.
+- Controller tester now provides recent and all-controls views, raw event counts, held duration, hit counts, numerical axis ranges and reset. Native navigation press/release tracking prevents test-specific release loss; restore the unclaimed-device handler when testing ends.
+- Live microphone meters have fast attack, slower release, peak hold, a clipping-frame tally, distinct no-frame/disconnected/focus states and same-device analyzer recovery. Capture is released only when owned by Vocal+.
+- Start at song setup to see player list and Ready count; use Up/Down to select, Left/Right or Yellow/Blue to cycle chart-supported difficulties, Green to toggle Ready and advance to the next unready player, Red/Start to exit. Native blockers remain active, with their reason shown. 
+- All 24 offline suites passed (540 reported checks, including 3,000 randomized player list/difficulty cases). Signed update and rollback models passed. Actual Windows compilation, Unity rendering and physical hardware still require verification. Launch gate, signing key and existing saved settings unchanged.
 
 ### v2.9.1 device dashboard and individual player setup
 

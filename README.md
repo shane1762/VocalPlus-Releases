@@ -2,13 +2,20 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current test release: v2.9.2
+## Current recovery hotfix: v2.9.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.2.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.3.zip).
 
-Existing v2.9.1 installations are eligible to install this signed gameplay-plugin update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.9.0 installations are eligible to install this signed recovery hotfix while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
 
-### v2.9.2 device diagnostics and individual setup refinement
+### v2.9.3 recovery hotfix
+
+- Fix the Windows recovery fixture that incorrectly added a 13th runtime reference despite the 12-entry signed baseline. The test now derives its reference list from the actual signed manifest.
+- Retain the exact known-good v2.9.0 gameplay revision for this emergency release. Dashboard and individual-player setup refinements from v2.9.1–2.9.2 are deferred; those releases failed the installer fixture before compilation and publication.
+- A future optional release update failure can proceed through normal verified recovery of a clean committed installed version. Partial publication journals, corrupt/mismatched receipts, incompatible Nightly and failed loader verification still block launch.
+- 24 offline suites passed (505 reported checks); actual Windows execution remains to be confirmed. Existing settings, signing trust and launcher integration preserved.
+
+### v2.9.2 device diagnostics and individual setup refinement (withdrawn from automatic feed)
 
 - Inventory assigned and unassigned devices using YARG's input catalog, native join rules and microphone watcher. Show connected/assigned counts, ignored devices and a live list-change notification; refresh to see newly detected rows. Test unassigned controllers without autojoining; unassigned microphones must first be assigned to use live meters.
 - Controller tester now provides recent and all-controls views, raw event counts, held duration, hit counts, numerical axis ranges and reset. Native navigation press/release tracking prevents test-specific release loss; restore the unclaimed-device handler when testing ends.
@@ -16,7 +23,7 @@ Existing v2.9.1 installations are eligible to install this signed gameplay-plugi
 - Start at song setup to see player list and Ready count; use Up/Down to select, Left/Right or Yellow/Blue to cycle chart-supported difficulties, Green to toggle Ready and advance to the next unready player, Red/Start to exit. Native blockers remain active, with their reason shown. 
 - All 24 offline suites passed (540 reported checks, including 3,000 randomized player list/difficulty cases). Signed update and rollback models passed. Actual Windows compilation, Unity rendering and physical hardware still require verification. Launch gate, signing key and existing saved settings unchanged.
 
-### v2.9.1 device dashboard and individual player setup
+### v2.9.1 device dashboard and individual player setup (withdrawn from automatic feed)
 
 - Main settings > Vocal+ > Device dashboard and input testers: assigned devices, connection status, saved calibration, live raw controller buttons/axes/hit counts and last mapped menu action. Start exits the controller tester.
 - Live microphone meters show RMS and peak dBFS, quiet/no-frame and near-clipping indicators. No recordings saved; release only dashboard-owned capture on exit.

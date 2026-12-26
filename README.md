@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.2
+## Current release: v2.10.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.2.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.3.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.3 adaptive menus, recovery and diagnostics
+
+- Restore native controller selection and scrolling after settings page rebuilds using the exact optional NavigationGroup.SelectAt signature and current-group guard, inspected at Nightly b4522 (17e82bec). Information rows do not consume navigation focus.
+- Detect sustained main-thread work over budget using two 64-sample windows; reduce only device catalog and player setup display polling, and recover after two healthy windows. Native input, scoring, capture and lyric timing remain unchanged.
+- Reduce pitch label measurement work with a bounded exact geometry cache and value-type captions; track lyric drawing separately from layout. Feature switch saves have readback verification.
+- Restore missing trial cache DLL/hash from verified journal backup; reject unknown existing DLL. Missing or changed staged artifacts are rebuilt automatically while stable gameplay remains selected. Diagnostic receipts include failing stage and bounded compiler or API error; rollback fixture failures have their own status.
+- 35 offline suites passed (798 reported checks). Actual Windows compiler, controller focus, rendering and performance still need live validation. Stable gameplay, gate, updater and signing trust unchanged.
 
 ### v2.10.2 feature isolation and performance diagnostics
 

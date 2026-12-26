@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.6
+## Current release: v2.10.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.6.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.7.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.7 microphone guide, history and controller navigation
+
+- Guided microphone preflight checks three-second quiet and speaking samples through the existing native dashboard meter. Reports low signal, noise or clipping and requires successful quality review before quiet speaker loopback. Guided result requires explicit confirmation; standalone measurement remains accessible. No new audio recording or capture path.
+- Local read-only history retains up to 12 saved measurements per profile/device/mode, timestamps, signed value, consistency, variation and change from previous result. Old calibration records remain readable.
+- Profile selection shows whether the last detected hardware baseline differs. Reuses shared hardware observation only for a single page; exact save/test comparisons remain fresh.
+- Controller navigation restores stable row identity for profile and mic selections and history; ambiguous or missing identities fall back to native index. Meter and instruction labels no longer consume selection. Existing ready/difficulty controls unchanged.
+- 39 offline suites passed (940 reported checks). Windows compilation, native meter behavior, real calibration, controller focus, compatibility and performance require machine-local validation; stable plugin and rollback retained.
 
 ### v2.10.6 guided calibration, hardware evidence and profiles
 

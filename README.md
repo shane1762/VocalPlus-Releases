@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.9.7
+## Current release: v2.9.8
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.7.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.8.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.8 preview validation and status
+
+- Adds signed candidate source hashes, reference snapshots and metadata-only private API contract checks before compile.
+- The persistent launcher panel distinguishes the last preview validation from the installed version and reports failures or missing inputs. No candidate gameplay is activated.
+- 31 offline suites passed (722 reported checks). Existing stable gameplay, gate and trust remain unchanged. Live Windows validation and gameplay are not yet verified.
+- Preview runs only when both YARC and YARG are closed, with local diagnostic receipts. No telemetry is uploaded.
 
 ### v2.9.7 automatic idle gameplay compile validation
 

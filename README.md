@@ -2,11 +2,17 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.9.4
+## Current release: v2.9.5
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.4.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.5.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.5 persistent launcher status panel
+
+- Live Windows indicator shows installed version, pending/installing/retry/ready status and last online check. Follows the official launcher when foreground; hides when it is minimized, another application is foreground or YARG runs. Independent nonactivating, mouse-transparent companion; no launcher UI modification.
+- Automatically enabled, optional toggle in installed UpdateSettings.cmd option 5. Diagnostics includes optional panel errors.
+- Existing update transaction, gate, notifications, gameplay and signing unchanged. 26 offline suites passed (578 reported checks, including 5,000 randomized panel placements). Actual Windows Forms rendering, DPI, focus and official launcher integration remain unverified.
 
 ### v2.9.4 update visibility
 

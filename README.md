@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.0
+## Current release: v2.10.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.1.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.1 guarded gameplay activation and feature controls
+
+- Staged gameplay can activate automatically on the next gated launch after exact runtime, source, API, compilation and local rollback transaction validation. The previous verified gameplay plugin remains backed up.
+- A unique launch challenge requires an in-game startup confirmation; missing confirmation, reported critical faults, incompatible runtime or interrupted publication restores the prior plugin at the next safe recovery. The same rejected candidate/runtime combination is not retried automatically.
+- Vocal+ settings adds global independent switches for device dashboard and meters, one-controller player setup, Favorites Only and profile/device calibration. Changes save immediately and apply on the next game launch. The launcher panel reports validation, trial and fallback status.
+- 33 offline suites passed (763 reported checks). Windows compilation, live launcher integration, hardware and Unity gameplay remain unverified; local validation gates activation. Existing native launch gate and signing trust are unchanged.
 
 ### v2.10.0 compatibility, performance and player setup interface
 

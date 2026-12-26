@@ -2,11 +2,17 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.9.5
+## Current release: v2.9.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.5.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.6.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.6 launcher recovery dashboard
+
+- Separate Nightly recovery and launch gate health rows, including the previous blocked launch or verified fallback. Last verified recovery and adapter health are distinct from a successful game launch.
+- Reject stale watchdog/health receipts and dead or reused process identities. Optional updater activity telemetry replaces the panel's admission-lock probe; existing updater transaction logic is unchanged.
+- 27 offline suites passed (613 reported checks). Deferred device dashboard and individual ready/difficulty branch passed 46 separate offline checks but is not included in this release. Live Windows/YARC/Unity behavior still needs confirmation. Gameplay and gate unchanged.
 
 ### v2.9.5 persistent launcher status panel
 

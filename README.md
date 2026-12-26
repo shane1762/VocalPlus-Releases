@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.9.9
+## Current release: v2.10.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.9.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.0.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.0 compatibility, performance and player setup interface
+
+- Inspected Nightly b4522 and upstream development commit 2aaebdc90d19; expanded private API validation for player cards, seats, navigation, controller bindings and microphone metering.
+- Staged player setup uses cached rows, adaptive five/six-player layout, and live native checks for all mutations.
+- Staged microphone ownership is conservative for shared BASS channels, with bounded refresh and immediate focus transitions.
+- Launcher status reports validation stages and limited automatic retry for timeouts. Existing production gameplay and launch gate remain unchanged.
+- 33 offline suites passed (756 reported checks). Windows compile, in-game rendering and real gameplay still need confirmation; staged code is not activated.
 
 ### v2.9.9 player setup refinement and safe preview testing
 

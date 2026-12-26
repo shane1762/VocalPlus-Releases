@@ -2,11 +2,20 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.3
+## Current release: v2.10.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.3.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.4.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.4 startup, maintenance and troubleshooting
+
+- Streaming SHA-256 retains exact verification; recovery receipts include stage timing. No actual Windows startup speedup claimed.
+- Guarded gameplay candidate caches bounded reflection metadata, reuses caption groups and uses exact typed layout keys.
+- Idle maintenance reclaims only aged, private Vocal+ artifacts, with retained current/recent candidates, rollback backups, cache, settings and signed installers. Skips active updates, pending trials and links.
+- In-game Troubleshooting center reports compatibility and device state and links to live testers without changing assignments or calibration.
+- Persistent launcher panel distinguishes new validation from past rollback and explicit candidate rejection. Existing feature isolation, automatic trial and rollback remain intact.
+- 36 offline suites passed (826 reported checks). Local compilation, gameplay, hardware, Windows recovery and performance remain unverified; local tests guard activation.
 
 ### v2.10.3 adaptive menus, recovery and diagnostics
 

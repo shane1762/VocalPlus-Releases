@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.4
+## Current release: v2.10.5
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.4.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.5.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.5 recovery, device monitoring and guided calibration
+
+- Classify disk-full and access-denied filesystem failures; unchanged compatibility failures back off, while changed input stamps trigger a fresh check. Preserve strict launch admission and prior rollback. Bounded local recovery history appears in Diagnostics.
+- Live dashboard detects device additions, removals, disconnects and reconnects when open; incomplete catalogs do not generate transitions. Manual refresh updates list membership without unexpectedly changing controller selection.
+- Skip unchanged dashboard text assignments and report settings page construction cost separately. Bound exact device identity digest caching.
+- Profile calibration presents audio with the native tick asset, silent single-color highway video and combined verification in sequence. Group saved values, undo, timing owner and feature preferences. Display sample quality; reject sparse/inconsistent samples; cancel on focus loss; fail silent video if native menu muting fails. Preserve existing shared-clock ownership and per-device timing math.
+- 37 offline suites passed (851 reported checks). Windows compilation, gameplay, actual device behavior, native menu layout, timing and speed remain unverified; local validation and automatic rollback guard activation.
 
 ### v2.10.4 startup, maintenance and troubleshooting
 

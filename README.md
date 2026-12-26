@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.1
+## Current release: v2.10.2
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.1.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.2.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.2 feature isolation and performance diagnostics
+
+- Optional dashboard, player setup, favorites and calibration startup hooks validate independently; a failing group is unpatched and quarantined for the exact tested game/core/plugin identity. Cleanup or receipt failures still reject the whole trial. A new runtime or candidate permits a fresh test; saved preferences are unchanged.
+- Detected dashboard and player setup runtime faults isolate those menu features and defer cleanup to the main update loop. Calibration is all-or-native at startup and does not change hooks mid-song.
+- In-game compatibility and performance page reports feature status, next-launch retry and main-thread average, peak and slow samples for selected work. Grouped lyric settings; dashboard reuses a sorting list and avoids unchanged text updates.
+- Persistent launcher indicator reports isolated features for the verified trial. 34 offline suites passed (781 reported checks). Actual Windows compilation, live integration, game behavior and measured performance remain pending. Permanent gameplay, gate and signing trust unchanged.
 
 ### v2.10.1 guarded gameplay activation and feature controls
 

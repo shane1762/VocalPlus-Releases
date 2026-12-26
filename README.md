@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.9.6
+## Current release: v2.9.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.6.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.9.7.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.9.7 automatic idle gameplay compile validation
+
+- Staged candidate refines individual player setup navigation, legacy mic-ready fallback, blocker indication, difficulty readback, mic focus/epoch cleanup and finite-sample handling. The candidate is not activated in this release.
+- After verified Nightly recovery, both YARC and YARG must be closed for the independent compile-only test. Low-priority compiler uses private snapshots of references and sources, cancels when either app opens or the watcher generation changes. The temporary DLL is deleted; nothing is installed or executed.
+- Compile result stays local in PreviewCompileStatus.json and PreviewCompile.log, visible through Diagnostics.cmd and UpdateSettings.cmd. Optional toggle in UpdateSettings.cmd option 6. No automatic telemetry upload.
+- 30 offline suites passed (704 reported checks). Signed archive delivery and previous recovery regressions passed. Live Windows compilation, rendering and gameplay remain unverified. Existing gameplay, updater, gate and signing trust unchanged.
 
 ### v2.9.6 launcher recovery dashboard
 

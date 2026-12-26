@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.5
+## Current release: v2.10.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.5.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.6.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.6 guided calibration, hardware evidence and profiles
+
+- Named-profile three-step guide uses native audible ticks, silent video highway and read-only verification. Confirm each measured offset; only a successful save advances. Profile, device, observed hardware and native automatic timing override checks guard the guide. Exiting keeps previously confirmed steps.
+- Read-only profile dashboard lists joined state, connected equipment, per-profile and per-device offsets/measurements and consistency ratings. Exact measurement-bound evidence sidecars preserve legacy calibration formats; older readings have no invented hardware baseline.
+- Advisory hardware warnings compare assigned device identities, reported native latency and compensation, display mode, optional Unity audio properties and Windows default multimedia endpoint where available. Cannot guarantee detection of a YARG-specific endpoint or identical hardware lacking stable identity. No silent invalidation of saved calibration.
+- Reuse the native audio result filtering, lazily enumerate cross-profile microphone records and reduce redundant device fingerprint work. Existing rollback, stable fallback and signed launch transport unchanged.
+- 38 offline suites passed (914 reported checks). Windows compilation, real hardware/COM behavior, actual in-game layout, calibration accuracy and live performance remain unverified; local checks and automatic rollback guard the new gameplay candidate.
 
 ### v2.10.5 recovery, device monitoring and guided calibration
 

@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.9
+## Current release: v2.11.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.9.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.0.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.0 hardware presets and quick guided calibration
+
+- Save and restore consistent, measured instrument audio/video, vocal-profile audio/video, and stable-endpoint microphone loopback calibrations for an exact profile/device/observed hardware context. Up to 24 setups per device, explicit confirmation, atomic existing timing records, undo, readback and revalidation. No cross-profile copying or automatic offset changes; restored values are not new measurements. Vocal-profile presets require fresh native input evidence (or a matching captured preset).
+- Basic calibration is the default, with advanced independent tests, manual offsets, and history grouped separately. Instrument quick guide skips the intervening page after a confirmed audio save and opens the silent video test with the explicit start control. Finish verification and review a preset directly.
+- Selected-profile and band comparison recommend matching hardware presets or retests. Separate nonselectable live feedback label reduces button text crowding. Reuse lyric line-height measurement content; share hardware observation for the band page rather than polling per frame.
+- 42 offline suites passed (1,034 reported checks). Actual Windows compilation, Unity gameplay, physical hardware accuracy, menu fit and startup performance remain unverified. Existing signed updater, machine-local trial, stable fallback and rollback retained.
 
 ### v2.10.9 band calibration verification and diagnostics
 

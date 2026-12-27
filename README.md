@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.2
+## Current release: v2.11.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.2.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.3.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.3 Solo calibration and guided multiplayer queue
+
+- On the solo Ready screen, use Yellow on the assigned instrument controller or F8 on the keyboard while unready on the main card. Solo START keeps its usual action. With multiple players, press START, select an unready player, then press Yellow.
+- Choose Guided calibration queue from the player page or calibration center. Check missing audio, video and mic loopback results separately. Start each test, approve the result, skip a device or pause and rescan. Review matching hardware presets before restoring. The queue leaves Ready status unchanged.
+- The Ready footer uses text and color for saved confidence and reserves space for the native strip. Added stray tap filtering, drift checks and stale input rejection. The gameplay changes use the existing guarded local trial.
+- All 45 offline suites passed, including signed feed and simulated upgrade checks. The isolated C# self-test passed 593 checks on Linux. The full plugin still needs Windows compilation and live YARG verification for controller navigation, display fit and timing.
 
 ### v2.11.2 Ready calibration status and quick access
 

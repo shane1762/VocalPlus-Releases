@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.8
+## Current release: v2.10.9
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.8.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.9.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.9 band calibration verification and diagnostics
+
+- New controller-accessible band comparison shows each uniquely assigned instrument's saved audio/video measurements, predicted shared and relative highway timing, and the latest gameplay observation for that profile/device in this YARG process. Native spawn clock and active note and beatline position reads must all be observed before reporting a highway correction as observed; a valid zero correction is distinguished from invalid offsets. These are runtime code-path observations, not physical calibration accuracy measurements.
+- Silent saved-video verification uses a calibrated test highway without opening the audio mixer. Audible and silent verification share the actual presentation-clock math and keep saved offsets unchanged. Live last-hit, running median and variation feedback updates only on accepted taps.
+- Rate-limited advisory monitoring reports sustained native shared-clock movement (at least 20 ms on three consecutive two-second observations) for eligible highway sessions; it does not infer latency from misses or adjust calibration. Runtime reports are bounded and in memory only.
+- 41 offline suites passed (1,001 reported checks). Actual Windows compilation, Unity gameplay, display alignment, controllers and hardware accuracy still require machine-local validation. Stable fallback, signed updater, and automatic rollback retained.
 
 ### v2.10.8 independent instrument highway calibration (guarded gameplay candidate)
 

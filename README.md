@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.10.7
+## Current release: v2.10.8
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.7.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.10.8.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.10.8 independent instrument highway calibration (guarded gameplay candidate)
+
+- Independent per-profile/device audio and video readings calculate a relative highway presentation offset, without changing the shared song audio or the input/scoring clock. Both saved readings are required; the optional highway setting defaults on for the candidate.
+- Verified b4522 source shows separate native spawn and element-position clock reads. Exact native call-site checks and runtime note/beatline position proof are required before independent timing activates. Unsupported or ambiguous setups retain shared video; native auto-calibration, replay, practice and nonstandard speeds are excluded. A shared clock remains for the stage, vocals and song audio. Actual Harmony/Unity behavior has not been verified.
+- Calibration history now shows change, range and signed bars; microphone guide provides actionable clipping, noise and weak-signal advice. Optional saved hardware-change reminders and a direct profile history entry.
+- 40 offline suites passed (968 reported checks). Windows compilation, gameplay, real simultaneous calibration and performance remain unverified; existing signed installer, machine-local validation, stable fallback and automatic rollback retained.
 
 ### v2.10.7 microphone guide, history and controller navigation
 

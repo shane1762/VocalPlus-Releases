@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.0
+## Current release: v2.11.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.1.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.1 automatic session presets and unified calibration center
+
+- Optional (default OFF) automatic preset matching at native song initialization. Uses one session snapshot for shared timing owner, instrument and microphone calibration; no active calibration file or history writes. Requires compatible hooks, exact profile/device/observed hardware, usable display and playback endpoint, normal speed, native auto-calibration disabled, and non-replay/non-practice gameplay. New differing confirmed measurements on current hardware take precedence; absent or unusable snapshots retain existing calibration. b4522 native constructor context inspected; actual gameplay remains unverified.
+- Unified calibration center lists connected human players, instrument audio/video confidence, microphone measurement status, automatic selection status, and direct access to player tests, presets and band verification. Forget an exact saved preset without changing active calibration. Menu verification forecasts automatic preset selection.
+- Four built-in lyric style presets: projector/large, high contrast, compact band, warm stage. Apply only appearance fields; display mode and timing unchanged.
+- 43 offline suites passed (1,075 reported checks). No additional background scanning, bounded song initialization selection; skipped when disabled or no presets folder. Actual Windows compilation, Unity gameplay, physical accuracy, UI fit and startup performance require local validation. Stable fallback, signed updater and rollback retained.
 
 ### v2.11.0 hardware presets and quick guided calibration
 

@@ -2,11 +2,18 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.1
+## Current release: v2.11.2
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.1.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.2.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.2 Ready calibration status and quick access
+
+- Read-only Ready screen status shows saved measurement state for joined players, separate instrument audio/video ratings, microphone measurement counts and hardware evidence. Disable the indicator in Saved timing. It is advisory, never prevents Ready or applies offsets.
+- In multiplayer, START opens player setup, select a player, YELLOW opens their calibration center only when unready, connected and the native dialog is available. LEFT/RIGHT change difficulty and GREEN toggles Ready. Solo START behavior remains native; calibration center remains available in main settings.
+- Cached hardware observation at 2.5 seconds (5 seconds under elevated menu work), one shared observation per refresh, no per-repaint device or file checks. Separate harmony captions have contrast-backed part badges.
+- 44 offline suites passed (1,349 PASS reports, including 256 eligibility combinations). Windows/Unity compile, actual Ready screen fit, controller navigation, physical hardware and startup performance require machine-local validation. Signed updater, local trial and rollback retained.
 
 ### v2.11.1 automatic session presets and unified calibration center
 

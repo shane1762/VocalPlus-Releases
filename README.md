@@ -2,11 +2,20 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.3
+## Current release: v2.11.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.3.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.4.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.4 Adaptive calibration and multiplayer synchronization
+
+- Steady tests can finish after 10 responses (11 for controller audio). Uneven timing can extend the test to 24. The final two or three responses check the proposed timing. Review the comparison with any matching previous result and confirm before saving. The instrument guide opens combined verification automatically. Singers still confirm final visual alignment.
+- Open Calibration Center → Multiplayer synchronization dashboard to compare the shared clock, individual timing estimates, microphone loopback and hardware evidence. The dashboard leaves saved settings unchanged.
+- In multiplayer Ready setup, press START and scroll past the last player to Team. Use Left or Right to choose Calibrate all, Ready all or Restore saved difficulties. **Pressing Green twice on Ready all within five seconds may start the song.** The guided calibration queue never readies players.
+- Added a warnings-only footer, device nicknames, preferred player reminders, sustained microphone level warnings, separate duet parts for harmony charts, instrumental countdown and projector margins. YARG retains device assignment.
+- The watcher recognizes numbered YARC downloads and staged installations. The status panel separates helper installation from gameplay startup confirmation.
+- All 46 offline suites and 760 isolated C# policy checks passed. Synthetic timing, karaoke and simulated multiplayer tests also passed. The full plugin still requires the local Windows compile and YARG startup checks. Physical latency, reconnect behavior, rendering and performance need live testing.
 
 ### v2.11.3 Solo calibration and guided multiplayer queue
 

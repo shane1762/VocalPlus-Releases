@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.5
+## Current release: v2.11.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.5.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.6.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.6 Song diagnostics and multiplayer reverification
+
+- Open Last song / timing and mic diagnostics in Vocal+ settings to review the last completed song. The report includes instrument hit patterns, observed timing corrections, microphone levels, clipping, capture gaps and frame pacing. Monitoring and notifications can be disabled separately. History stays in memory for the session. Optional local exports omit names, titles and raw audio.
+- Consistent early or late hits on two different charts can suggest a test change of up to 15 ms for a calibrated instrument. Replaying one chart counts once. Unstable or ambiguous sessions suppress suggestions. Hit timing includes player and chart effects. Verify changes with the guide before saving.
+- The guided queue flags affected players when hardware, native input or shared timing changes. Confirm each test to record verification. Choose Verify entire band to check everyone. The Ready screen rotates longer lists and shows saved audio and video offsets when space permits.
+- Live microphone meters include a four-second bleed test, adjustable warning sensitivity, duplicate input warnings and local microphone preferences. YARG controls device assignment.
+- All 48 offline suites passed, including signed upgrade and rollback checks. The C# policy, timeline and simulated gameplay tests passed 3,692 checks. Windows compilation against the installed game, in-game timing and live multiplayer hardware still need verification.
 
 ### v2.11.5 Resume verification and choose the next player
 

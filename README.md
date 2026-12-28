@@ -2,11 +2,20 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.6
+## Current release: v2.11.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.6.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.7.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.7 Band preparation, timing history and score review
+
+- Open Calibration center → Prepare entire band to review disconnected inputs, preferred player mismatches, shared microphones and pending tests. Remember this lineup saves a local fingerprint. Players still confirm their own calibration checks.
+- A compact results strip rotates through player summaries on supported score screens. The detailed report remains under Last song / timing and mic diagnostics. Choose Trend history and results strip to change its visibility or enable local history across launches.
+- Cross-session history is off by default. When enabled, it keeps up to six chart summaries per setup for 30 days, without song titles, player names or audio. The evidence percentage tracks progress toward three consistent charts. A repeated chart counts once.
+- The instrument A/B check compares current timing with a predicted adjustment using the same taps. A separate measurement and confirmation are required to save a change. Optional Precision mode requires 24 taps, including three independent check taps.
+- Passive microphone monitoring can resume on the same identifiable channel after a disconnect. Pause settings include quick lyric controls. Compatibility and performance shows monitoring work time.
+- All 49 offline suites passed, including signed upgrade and rollback tests. The C# and simulated checks passed 4,411 cases. Windows compilation against the installed game, in-game display fit and real hardware timing still need live verification.
 
 ### v2.11.6 Song diagnostics and multiplayer reverification
 

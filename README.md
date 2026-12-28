@@ -2,11 +2,19 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.4
+## Current release: v2.11.5
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.4.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.5.zip).
 
 Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+
+### v2.11.5 Resume verification and choose the next player
+
+- If a guide saves audio and video and the combined check is interrupted, open that player's calibration page and choose Resume combined check. The guided queue also offers Combined check only when both measurements match. Finishing the check leaves the offsets unchanged.
+- Choose next player or device lets you select any pending test. Recheck saved audio and video lets you verify existing pairs, including earlier saves. Earlier releases have no recorded combined check.
+- The Ready footer flags pending checks. The synchronization dashboard shows the last solo, band or visual result for matching settings and hardware. Recheck after changing the band or timing owner. Singer alignment still requires visual confirmation.
+- The instrument check now requires at least two final taps within 30 ms of the target as well as a consistent fit. A change of input, controller, profile, saved values or applicable preset can invalidate a test.
+- All 47 offline suites passed, including the signed update from v2.11.4. The isolated C# policy suite passed 1,341 checks. Simulated queue, guide and Ready All tests passed. Windows compilation against the installed game, launch behavior, real controller and microphone timing, and display fit still need live verification.
 
 ### v2.11.4 Adaptive calibration and multiplayer synchronization
 

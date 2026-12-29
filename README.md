@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.11.9
+## Current release v2.12.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.9.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.0.zip).
 
-Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. For new installations, extract the full ZIP and run Setup.cmd once.
+For a new installation or a manual upgrade, extract the entire ZIP and run **Setup.cmd**. Continue launching Nightly through the official YARC Launcher. Existing v2.11.9 installations can receive this signed update while YARG is idle. If an update is pending, close the game normally and let the helper finish.
+
+### v2.12.0 Prepare to Play, calibration management and vocal diagnostics
+
+- Join your players in YARG, then open **Vocal+ settings → Quick Setup / Prepare to Play**. One click checks the lineup, looks for saved profiles and lists the remaining tests. Resolve shared inputs or possible microphone swaps in YARG. Choose **Begin** to start the first check. Applying presets and restoring a profile still require confirmation.
+- **Calibration → Input correction** starts in Assisted mode for new installations. Automatic instrument trials are optional and can affect scoring. Shared timing shifts and inconsistent hits pause individual learning. Review up to six earlier correction values per setup. Prepare to Play flags missing combined checks and requests reverification at 30 days.
+- **Vocals → Last song / timing and mic diagnostics** shows quiet and active levels, abrupt silences, capture gaps and duet imbalance. Two qualifying interrupted songs can queue a mic check. Use **Guided pair** with separate input channels to check routing and bleed. These readings cannot measure speaker monitoring delay.
+- **Lyrics & Appearance → Karaoke timing** adds upcoming singer cues, break progress and optional bouncing syllable guidance, adaptive contrast and instrument highway protection. Smart wrap can split longer lines at word boundaries.
+- **System → Compatibility and performance** shows timing and memory measurements. A local compatibility report is generated once per session when the adapter is ready and idle. Export a dated copy after a song to include recent measurements.
+
+All 52 offline suites and 21,695 isolated C# checks passed, including simulated layouts and the signed upgrade from [v2.11.9](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.9.zip). Full compilation with installed game assemblies, native Windows launch and physical device timing still need live verification.
 
 ### v2.11.9 Calibration review, band profiles and vocal sync
 

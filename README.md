@@ -2,11 +2,20 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.1
+## Current release v2.12.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.1.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.3.zip) · [SHA-256](latest-v2.sha256.txt)
 
-For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**. Continue launching Nightly through the official YARC Launcher. Existing [v2.12.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.0.zip) installations can receive the signed update while YARG is idle. Close the game normally to let a queued update finish.
+For a new installation or manual upgrade, extract the whole ZIP and run **Setup.cmd**. Keep using the official YARC Launcher to launch Nightly. If you have [v2.12.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.1.zip) with automatic updates enabled, open YARC to check for v2.12.3. Close YARG normally so a queued update can finish. You can skip v2.12.2.
+
+### v2.12.3 Reconnect recovery, clock protection and duet checks
+
+- In **Quick Setup → Prepare to Play**, reconnect a device to the same player in YARG. Choose **Resume** to repeat the interrupted check. The queue keeps verified steps when the setup still matches. Checks you deliberately skipped stay deferred until you rescan or start a new setup.
+- The lobby watches for changes in the playback and display settings exposed by YARG. Audio and video clock warnings stay pending beyond the eight-song history window, up to 30 days. Verification clears them. Instrument learning pauses while verification is due and previously saved corrections remain in place. Turn on **Remember trends across launches** to retain history between sessions.
+- Choose **Check mic levels and separation → Guided pair** to compare two distinct channels, including microphones on different pages. Stay quiet first, then sing separately as prompted. Each direction gets a separation estimate in dB. The check uses unsmoothed signal levels and stops if a channel changes hands. It can flag a shared mix, swapped inputs, clipping, noise and gaps. Speaker monitoring delay needs a separate check.
+- This release includes the v2.12.2 improvements. The lobby shows per-player readiness, the mic guide requests a third run when two loopbacks disagree, and a saved verified calibration can be reviewed before restoring. **Voice sync and duet preview** includes simultaneous parts. **System** adds local diagnostic reports and update history.
+
+All 55 offline suites and 62,190 isolated C# checks passed. A local HTTPS simulation verified the direct upgrade from v2.12.1. Windows installation, compilation against installed Nightly assemblies, YARC launch and physical microphone timing still need live verification.
 
 ### v2.12.1 Calibration learning, multiplayer setup and singer timing
 

@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.9
+## Current release v2.13.0
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.9.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.8](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.8.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.0.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.9](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.9.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.12.9. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.0. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.0 Setup, duet soundcheck, Stage Mode and Party Mode
+
+- **Optimize My Setup** reviews connected players and starts the remaining guided checks or opens a matching preset for review. See separate audio, video and microphone confidence ratings. If two speaker setups share a Windows output, choose a **Playback route** label before calibrating each one. Auto keeps your existing presets.
+- **Everyone Ready** highlights unresolved calibration checks. Late arrivals can review their setup while others are ready. YARG retains control of instrument assignments and starting the song.
+- **Duet Soundcheck** shows live levels and scores the separate turns and joint test. After three clean guided checks you can see sensitivity guidance for each input. Vocal+ leaves gain and direct monitoring unchanged.
+- **Karaoke Stage Mode** adds fullscreen lyrics for vocal-only songs, viewing distance presets and an optional audience view on an extended display. Unity may keep a secondary display active until YARG closes.
+- **Party Mode** suggests player rotations and songs by vocal part count from charts played during this party. Keep song monitoring on for session totals and suggestions.
+- **System** includes an anonymous local session export, Nightly recovery options and performance regression warnings. The renderer now reuses the lyric lane list across frames.
+
+All 59 offline suites and 122,948 isolated C# checks passed, including a simulated 24-hour microphone session. Local HTTPS upgrade simulations covered v2.12.4 through v2.12.9. Windows setup, YARC launch, live Nightly compilation, physical microphone behavior and dual-display rendering still need real-device verification.
 
 ### v2.12.9 Calibration confidence, returning players and vocal levels
 

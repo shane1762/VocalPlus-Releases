@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.7
+## Current release v2.12.8
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.7.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.6](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.6.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.8.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.7](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.7.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.12.7. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.12.8. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.12.8 Timing convergence, Band Ready and adaptive vocal checks
+
+- **Last song** marks timing as settled after three distinct charts with consistent, precise results near the target. When timing varies, automatic trials require stronger evidence. Retained trials show the change in mean absolute error on the same two charts. Assisted remains the default.
+- **Remember this lineup** saves individual preferences for returning players. Review settings even when only part of the band returns. Changed inputs require review. **Resume Fix All** offers matching unfinished checks for up to seven days.
+- **Quick soundcheck** takes eight seconds. Start with two seconds of quiet, then sing for three seconds each. Both inputs need three clean guided turns, a recent check, clear separation from room noise and enough peak headroom. Quick checks leave learned levels unchanged. Use **Duet Soundcheck** to update them.
+- **Last song** compares each singer’s level and volume range with guided turns and flags recurring overlap. Check for bleed by singing separately. Vocal+ leaves hardware gain unchanged.
+- Adaptive captions enlarge sparse held phrases and show shared harmony entrances. **Basic settings** offers fewer menu choices. **System** includes session performance, individual category resets and Nightly compatibility details.
+
+All 57 offline suites and 76,294 isolated C# checks passed, including an eight-hour simulation with 2.88 million paired microphone readings. Local HTTPS tests covered upgrades from v2.12.4 through v2.12.7. Windows installation, live Nightly compilation, YARC behavior and physical microphones still need live verification.
 
 ### v2.12.7 Timing recovery, hands-free band setup and Duet Soundcheck
 

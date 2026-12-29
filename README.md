@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.8
+## Current release v2.12.9
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.8.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.7](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.7.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.9.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.8](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.8.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.12.8. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.12.9. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.12.9 Calibration confidence, returning players and vocal levels
+
+- **Last song** and **Input correction** show how consistent your timing is and estimate how many more songs will help. A steady shift across five qualifying charts over at least four days can prompt a timing check. Assisted calibration remains the default.
+- **Band Ready** shows progress as players join. **Remember this lineup** suggests roles and difficulties. You can approve a personal settings restore for the next matching multiplayer Ready screen. A changed input or local edit blocks the restore.
+- **Duet Soundcheck** learns each singer’s soft, typical and loud levels after three clean guided turns on the same input. **Quick soundcheck** uses those levels to suggest mic placement or gain checks. Vocal+ saves no audio and leaves interface gain and direct monitoring alone.
+- **Upcoming phrase** has separate previews for all three vocal parts. **Session performance** offers Economy, Adaptive and Full effects. Enable monitoring and saved trends to compare frame times across releases, starting with v2.12.9.
+- The new updater retries an interrupted download once outside the launch gate and checks the installed version and setup receipts. Every downloaded package still needs a valid signature.
+
+All 58 offline suites and 77,505 isolated C# checks passed, including a simulated 12-hour microphone session. Local HTTPS simulations covered upgrades from v2.12.4 through v2.12.8. Windows setup, YARC launch, in-game rendering and physical microphone behavior still need live verification.
 
 ### v2.12.8 Timing convergence, Band Ready and adaptive vocal checks
 

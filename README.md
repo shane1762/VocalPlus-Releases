@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.0
+## Current release v2.12.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.0.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.1.zip).
 
-For a new installation or a manual upgrade, extract the entire ZIP and run **Setup.cmd**. Continue launching Nightly through the official YARC Launcher. Existing v2.11.9 installations can receive this signed update while YARG is idle. If an update is pending, close the game normally and let the helper finish.
+For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**. Continue launching Nightly through the official YARC Launcher. Existing [v2.12.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.0.zip) installations can receive the signed update while YARG is idle. Close the game normally to let a queued update finish.
+
+### v2.12.1 Calibration learning, multiplayer setup and singer timing
+
+- **Quick Setup → Prepare to Play** and the guided queue refresh after two consistent observations of a lineup change. New band saves remember roles and device labels. Review a matching setup to restore settings. Join players and assign controllers or microphones in YARG.
+- **Calibration → Input correction** adds direct access to cross-session learning. Remembering trends and automatic trials are separate opt-ins. Assisted remains the default. When learning is enabled, local history retains up to six trend summaries and three reference charts per setup for 30 days. A new retained correction rolls back when two distinct reference charts each worsen by more than 4 ms without an intervening good reference. Unrelated songs no longer count against it.
+- **Vocals → Voice sync and duet preview** lets each joined singer keep a personal lyric offset and highlight color when changing parts in the same layout. These are visual settings. For capture timing, use **Microphone calibration** to compare two speaker loopback measurements. Late and dropped inputs are tracked per supported calibrated channel. A queued microphone recheck now retains the saved measurement needed to start the guide.
+- **Lyrics & Appearance → Karaoke timing** adds TV and projector readability, singer countdowns, and smoother highlighting. Longer vocal phrases can resume after shorter overlapping phrases. Timeline lookups and text rendering have been optimized.
+- **System → Updates and version history** shows local update and trial receipts and up to eight recorded installations. Compatibility and performance flags changed Nightly assemblies and offers feature-specific guidance. Interrupted plugin upgrades can recover a missing cached DLL from a verified backup.
+
+All 53 offline suites and 58,049 isolated C# checks passed. The signed upgrade from v2.12.0 was simulated. Full Windows compilation against installed game assemblies, YARC launch and physical microphone timing still need live verification.
 
 ### v2.12.0 Prepare to Play, calibration management and vocal diagnostics
 

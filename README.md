@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.3
+## Current release v2.12.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.3.zip) · [SHA-256](latest-v2.sha256.txt)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.4.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.3](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.3.zip)
 
-For a new installation or manual upgrade, extract the whole ZIP and run **Setup.cmd**. Keep using the official YARC Launcher to launch Nightly. If you have [v2.12.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.1.zip) with automatic updates enabled, open YARC to check for v2.12.3. Close YARG normally so a queued update can finish. You can skip v2.12.2.
+With automatic updates enabled, open the official YARC Launcher to check for v2.12.4. Close YARG normally to let a queued update finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.12.4 Timing forecasts, multiplayer setup and duet balance
+
+- **Calibration** can prompt you to verify timing after three different charts show a consistent shift. The forecast leaves saved offsets unchanged. With **Remember trends across launches** enabled, you can restore your last verified calibration for the same setup and undo the restore.
+- **Quick Setup → Prepare to Play** highlights unresolved checks, flags controller swaps and suggests saved band setups. Choose **Resolve next** to start a pending check or expand the list to see each player's status.
+- **Check mic levels and separation** shows live balance with two separate inputs. **Guided pair** compares several samples per singer and flags repeated imbalances across clean checks. Capture gaps can prompt a wireless or USB check. Speaker monitoring delay requires a separate test.
+- Karaoke badges follow syllables and pauses. The bouncing guide follows text length, and matching harmony lines can display a combined part label. Use separate duet rows for independent colors.
+- **System** shows feature changes since the previous launch. You can retry isolated features on the next launch, request a return to previous gameplay during a trial and review rollback history.
+- The signed installer has 100 entries, down from 158. Windows self-tests remain included. Development tools and offline tests are packaged separately.
+
+All 56 offline suites and 62,253 isolated C# checks passed. A local HTTPS simulation verified the upgrade from v2.12.3. Windows installation, compilation against installed Nightly assemblies, YARC launch and physical mic timing still need live verification.
 
 ### v2.12.3 Reconnect recovery, clock protection and duet checks
 

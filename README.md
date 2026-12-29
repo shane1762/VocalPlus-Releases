@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.4
+## Current release v2.12.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.4.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.3](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.3.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.6.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.4](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.4.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.12.4. Close YARG normally to let a queued update finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.12.6. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.12.6 Protected profiles, calibration follow-up and duet balance
+
+This release includes the changes developed in v2.12.5. You can update directly from v2.12.4.
+
+- **Band profiles and recovery** can restore saved styles and singer sync for an approved group at Ready. Edits made after approval pause automatic replacement. To keep those edits, save a new slot or replace the older one. To use the saved copy, review the slot and approve replacement. Anyone who enabled automatic restore in v2.12.5 needs to renew approval before it can overwrite profiles.
+- **Input correction** compares timing across charts and adapts automatic trial size to the evidence. A failed or inconclusive trial pauses new automatic trials for that setup during the session. Select the player and choose **Resume trials with fresh charts** to start over. Two different charts still have to improve before a trial is retained.
+- **Check mic levels and separation → Sing together** compares both inputs over eight seconds and flags changes in which singer is louder, clipping and insufficient overlap. Use **Guided pair** for individual gain advice. The song report withholds mic ratings and balance comparisons for suspected duplicate channels.
+- Harmony comparisons avoid temporary trimmed strings. Microphone reports reuse the level calculation until another sample arrives.
+
+All 57 offline suites and 63,190 isolated C# checks passed, including repeated simulations. Local HTTPS tests covered upgrades from v2.12.4 and v2.12.5. Windows installation, compilation against installed Nightly assemblies, YARC launch and physical microphone testing still need live verification.
 
 ### v2.12.4 Timing forecasts, multiplayer setup and duet balance
 

@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.12.6
+## Current release v2.12.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.6.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.4](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.4.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.7.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.6](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.6.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.12.6. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.12.7. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.12.7 Timing recovery, hands-free band setup and Duet Soundcheck
+
+- **Calibration** can remember paused trials for up to 30 days when song monitoring and **Remember trends across launches** are enabled. Three distinct clean charts let learning restart after a failed trial. After a manual undo or cancellation, select **Resume trials with fresh charts** to resume early.
+- **Ready** prepares checks for a stable lineup and prioritizes changed inputs. Select **Fix All** to work through pending checks. Complete the taps and microphone steps when prompted. Assignment changes interrupt the sequence.
+- **Duet Soundcheck** guides you through 3 seconds of silence, 5 seconds per singer, then 8 seconds together after clean individual turns. You can reset gain history separately for each input. Vocal+ leaves physical gain unchanged.
+- **Band profiles and recovery** keeps three previous versions of each saved slot. Review a restore to choose specific files or matching profile settings. Automatic restoration still requires approval.
+- Try **Couch XL / duet** for larger lyrics. Adaptive lines improve spacing and long-phrase layout. The launcher panel shows update stages and offers a local status report.
+
+All 57 offline suites and 75,735 isolated C# checks passed, including repeated simulations. Local HTTPS tests covered upgrades from v2.12.4, v2.12.5 and v2.12.6. Windows installation, compilation against installed Nightly assemblies, launcher behavior and physical microphone testing still need live verification.
 
 ### v2.12.6 Protected profiles, calibration follow-up and duet balance
 

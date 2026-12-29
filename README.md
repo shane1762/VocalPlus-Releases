@@ -2,11 +2,23 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.0
+## Current release v2.13.1
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.0.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.12.9](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.12.9.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.1.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.0.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.0. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.1. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.1 Returning bands, microphone feedback and saved party queues
+
+- **Players and calibration** remembers your speaker label for each Windows output. If speakers and a soundbar share a splitter, choose the one you hear before calibrating.
+- **Automatic difficulty** lets a group save its choices once. On a matching setup, Vocal+ restores available difficulties through YARG, which saves them to player profiles. Ready players keep their choices. You still assign devices and start the song in YARG.
+- **Check microphones** separates measured loopback timing from signal quality. Last song compares levels with recent performances. Repeated interruptions prompt a wired comparison. Gain and gate settings stay under your control.
+- **Lyrics and Stage Mode** saves viewing preferences and offers an eight-second audience preview. Adjust audience timing separately by up to 250 ms. Optional reconnection matches display number and resolution, so identical screens can swap.
+- **Party queue** searches YARG's loaded library by title, artist, vocal part count and favorites. Save up to 50 charts. Choose the song in YARG and keep song monitoring on to remove played songs from the queue.
+- **System and repair** offers larger text and can set damaged preferences aside without resetting profiles or calibration. Choose Expert Mode for the full menu.
+- Fixed duet sample pairing after the analyzer clock passes 24 hours. Smooth highlighting allocated about 61% fewer bytes in an isolated 60,000-call benchmark.
+
+All 59 offline suites and 128,813 isolated C# checks passed, including a simulated 48-hour session. Local HTTPS upgrade tests covered v2.12.4 through v2.13.0. Windows setup, YARC launch, live Nightly compilation and physical microphone and display behavior still need real-device verification.
 
 ### v2.13.0 Setup, duet soundcheck, Stage Mode and Party Mode
 

@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release: v2.11.7
+## Current release v2.11.9
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.7.zip).
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.9.zip).
 
-Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. New installations: extract the full ZIP and run Setup.cmd once.
+Existing v2.9.0 installations are eligible to install this signed helper update while the official YARC Launcher is open, YARG is idle, and the gate is healthy. Older releases may require both applications closed once. For new installations, extract the full ZIP and run Setup.cmd once.
+
+### v2.11.9 Calibration review, band profiles and vocal sync
+
+This update includes the v2.11.8 changes. You can upgrade directly from [v2.11.7](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.11.7.zip). Saved measurements, approved corrections and band profiles carry over. Timing evidence starts fresh to keep Manual sessions and different correction amounts separate.
+
+- Open **Calibration center → Input correction**. Assisted is the default. Automatic is opt-in and can affect scoring. A trial uses a 2–5 ms step with a 15 ms overall limit in either direction. Replay two different reference charts to verify improvement. The review shows chart names or codes, progress, remaining attempts and an option to undo the last retained step. Song titles stay in memory. Chart-only offsets require separate approval.
+- **Band profiles and recovery** saves up to eight setups. Review the changes before restoring a matching lineup. Choose profile settings only to keep calibration, device settings and difficulties. A recovery copy preserves existing values before changes.
+- Under **Lyrics and appearance → Voice sync and duet preview**, compare the original and adjusted timing at normal or half speed. Fine-tune the lyrics, individual harmony parts and supported vocal highway in 1 ms steps. These visual adjustments leave scoring unchanged.
+- In **Live microphone meters**, start Guided pair for a countdown, separate level checks and bleed feedback. A difference of at least 6 dB between clear samples is flagged. Microphone capture adjustments can affect scoring and do not change speaker monitoring delay.
+- All 51 offline suites and 13,919 isolated C# checks passed. Signed upgrade simulations covered v2.11.7 and v2.11.8. Windows compilation against an installed game, native YARC launch and real hardware performance still need live verification.
 
 ### v2.11.7 Band preparation, timing history and score review
 

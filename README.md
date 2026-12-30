@@ -2,11 +2,21 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.2
+## Current release v2.13.3
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.2.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.1.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.3.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.2](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.2.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.2. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.3. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.3 Party results, word-aware lyrics and microphone recovery
+
+- **Party Mode** shows the next song and the queue count after a queued song finishes. Keep song monitoring on. Use **Continue** to open the next difficulty and Ready screen. Click an action or use F6 to play next, F7 to skip, F9 to undo the last removal, or F10 to replay. F5 dismisses the offer. Native setlists keep their own controls.
+- **Adaptive lyrics** measure words before paging. Each harmony part has its own draw check and simplified fallback. Stage Mode can reuse measured pages from the main display.
+- **Microphones** get bounded retries in menus for unambiguous saved endpoints and channels. YARG handles live capture during songs. Use **Check microphones → Sing to identify** for an eight-second routing check. Vocal+ leaves uncertain assignments for you to review.
+- **Preview lyrics** in a vocal chart’s library options to inspect phrases and harmonies, adjust text size, spacing and placement, and apply or undo changes for the selected profile.
+- **Bookmarks** are available with song monitoring enabled. Press F7 during play or press both gamepad sticks together. Review marked phrases in **Lyrics and Stage Mode → Preview recent songs**. The last-song report includes frame stalls and capture interruptions. No audio is saved.
+
+All 59 offline suites passed. The 130,498 isolated C# checks include simulated and repeated cases. Local HTTPS upgrade simulations covered v2.12.4 through v2.13.2. Windows installation, live Nightly compilation, controller navigation, physical input recovery and projector output still need real-device verification.
 
 ### v2.13.2 Party playback, solo microphone training and lyric recovery
 

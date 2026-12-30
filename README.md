@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.4
+## Current release v2.13.5
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.4.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.3](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.3.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.5.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.4](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.4.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.4. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.5. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.5 Audio-synced editing, duet practice and TV lyrics
+
+- **Edit along with the song.** In the library, choose **Preview lyrics → Loop local audio**. Drag a word marker or adjust its timing in 5, 10, 25 or 50 ms steps. Undo or redo changes, compare the original and choose **Save for this chart**. Playback uses YARG’s local mixer, preview volume and censorship setting. Silent editing remains available. Edits affect the displayed lyrics only.
+- **Practice separate entrances.** In **Lyrics and Stage Mode → Duet display**, use Auto or choose a part for each practice input. In Practice, F6 selects a saved mark, F7 loops, F9 toggles count-in and F10 restores the section. F2 and F3 adjust speed. Timing and pitch hints are estimates. Saved trends can retain best passes and suggest slower retries.
+- **Set up a TV.** Extend the Windows desktop, choose an additional display in Stage Mode and open **TV display settings**. Set size, margins, colors, names, upcoming lines and stacked or side-by-side lyrics. Reversing the display order leaves mic assignments intact. Use **Remember and reconnect** to match the display by number and resolution.
+- **Review the party queue.** Check setlist compares queued chart IDs, vocal parts and joined instruments with library metadata. Keep, move, replace or skip flagged songs.
+- **Back up local changes.** Upgrade setup saves a pre-upgrade snapshot when settings exist. **Local backups and recovery** now includes chart edits, practice data, TV settings and named setlists. Keep backups private.
+- **Check performance.** Compatibility check reports caption layout issues, mic interruptions, TV failures and editor playback errors. Repeated failures can suspend the affected display or playback feature until retry.
+
+All 59 offline suites passed, including a rerun from the packaged source. Local HTTPS upgrade simulations covered v2.12.4 through v2.13.4. Live Windows installation, Nightly compilation, audio timing, two-mic input and TV output still need real-device verification.
 
 ### v2.13.4 Chart editor, duet display and practice loops
 

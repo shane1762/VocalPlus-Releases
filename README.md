@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.1
+## Current release v2.13.2
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.1.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.0](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.0.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.2.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.1](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.1.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.1. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.2. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.2 Party playback, solo microphone training and lyric recovery
+
+- **Party queue** is available in the normal music library on compatible Nightly builds. Add a vocal chart from its song options. Choose **Play next** to open YARG’s difficulty and Ready screen. Keep song monitoring enabled to remove completed songs from the queue.
+- **Check microphones → Train** guides one singer through a 16-second check. After three clean runs, look for a suggested gate. With two singers, use **Identify inputs** to check for swapped channels. Gain and assignments stay under your control.
+- **Lyrics** can split long phrases at timed syllable boundaries and recover when expected draws are missed. Repeated missed draws return the chart to native lyrics.
+- **Lyrics and Stage Mode → Preview recent songs** lets you inspect up to three vocal charts played this session, switch harmony parts, compare high contrast and preview audience lyrics without audio.
+- **System and repair** adds Couch Mode, controller focus underlining where supported, portable settings backup and selective restore. Keep your backup private.
+- **Run compatibility check** inspects loaded features. Save diagnostics for local review of slow frames, lyric recovery and hook availability.
+
+All 59 offline suites and 130,095 isolated C# checks passed. Local HTTPS upgrade simulations covered v2.12.4 through v2.13.1. Windows installation, live Nightly compilation, controller navigation, microphone behavior and projector output still need real-device verification.
 
 ### v2.13.1 Returning bands, microphone feedback and saved party queues
 

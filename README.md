@@ -2,11 +2,22 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.5
+## Current release v2.13.6
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.5.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.4](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.4.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.6.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.5](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.5.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.5. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.6. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.6 Waveform editing, vocal timing and karaoke presentation
+
+- **Edit along with the waveform.** Open a vocal song’s options in the music library and choose **Preview lyrics → Loop local audio**. Click the waveform to seek, drag word blocks, trim their ends or shift a selection. Zoom in or play at half speed for finer edits.
+- **Check timing.** Choose **Scan vocal entrances** to sample up to 12 phrases on the selected part. This requires a separate vocal stem. A consistent offset across multiple clear entrances can suggest a chart-wide adjustment. Check the preview before choosing **Save for this chart**. Mixed tracks still support manual timing. Edits leave scoring and the original files unchanged.
+- **Set up karaoke.** In **Lyrics and Stage Mode → Karaoke presentation**, choose the background, rolling transitions, timing ball and entrance cues. Fullscreen lyrics are for vocal-only sessions.
+- **Save a duet.** Join two vocal profiles with one distinct mic each. On a harmony chart, open **Preview lyrics → Duet assignments**. Vocal+ checks both profiles and mic identities before recalling the pair. YARG retains control of input routing.
+- **Find a song or practice a weak phrase.** Filter **Party queue → Find songs** by song status. Open **Last vocal performance** for pitch and entrance estimates. Save a phrase as a practice mark, then use F6 to select it and F7 to loop it in YARG Practice.
+- **Check performance.** Open **System and repair → System health and live checks** for startup checks and measured editor, display and drawing times. Repeated layout warnings simplify captions for the current song.
+
+All 59 offline suites passed, including a clean run from the packaged source. Local HTTPS update simulations covered v2.12.4 through v2.13.5. Windows installation, live Nightly compilation, audio timing, two-mic input and TV output still need real-device verification.
 
 ### v2.13.5 Audio-synced editing, duet practice and TV lyrics
 

@@ -2,11 +2,23 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.6
+## Current release v2.13.7
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.6.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.5](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.5.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.7.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.6](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.6.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.6. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.7. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.7 Full-song editing, drift correction and custom duets
+
+- **See the whole song.** In the music library, open a vocal song’s options and choose **Preview lyrics → Full song**. For supported local audio, Vocal+ builds a waveform in the background and caches volume levels. For packed songs, try the playback scan.
+- **Edit a section.** Jump to a named section, zoom up to 32× and choose the timeline size. Use **Start phrase range** to drag or nudge several phrases together. Undo, redo and draft recovery are available.
+- **Correct drift.** With an isolated vocal track, choose **Correct drift → Preview corrections**. Vocal+ looks for nearby entrances that agree, skipping uncertain and manually timed phrases. Listen before choosing **Save for this chart**. Automatic shifts can be removed separately.
+- **Make a duet from a solo chart.** Use **Assign singers** for individual lines or sections. Alternate sections can share named choruses. The cues leave YARG scoring, microphone routing and the song files unchanged.
+- **Exchange lyrics.** Place a UTF-8 LRC, enhanced LRC or SRT file beside the song or in **Documents / VocalPlus-Lyrics**. Preview the replacement for the selected vocal part before saving. A chart with a vocal part is required.
+- **Customize Stage Mode.** Open **Lyrics and Stage Mode → Karaoke presentation** to select slow waves, audio-reactive lights or a steady background and toggle score visibility.
+- **Practice with feedback.** Press F8 in Practice to toggle coaching. Compare each singer’s detected pitch with the target. Two strong passes with enough coverage from each active singer raise the speed by five percentage points, up to 100%.
+
+All 59 offline suites passed from the packaged source. Local HTTPS simulations covered upgrades from v2.12.4 through v2.13.6. Windows setup, live Nightly compilation, audio timing, microphones and TV output still need real-device verification.
 
 ### v2.13.6 Waveform editing, vocal timing and karaoke presentation
 

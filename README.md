@@ -2,11 +2,23 @@
 
 Automatic signed releases and updates for YARG Vocal+.
 
-## Current release v2.13.3
+## Current release v2.13.4
 
-[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.3.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.2](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.2.zip)
+[Download the signed installer ZIP](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.4.zip) · [SHA-256](latest-v2.sha256.txt) · [Previous installer v2.13.3](https://github.com/shane1762/VocalPlus-Releases/raw/refs/heads/main/YARG_VocalPlus_v2.13.3.zip)
 
-With automatic updates enabled, open the official YARC Launcher to check for v2.13.3. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+With automatic updates enabled, open the official YARC Launcher to check for v2.13.4. Close YARG normally so a queued update can finish. For a new installation or manual upgrade, extract the entire ZIP and run **Setup.cmd**.
+
+### v2.13.4 Chart editor, duet display and practice loops
+
+- **Edit one chart.** From the library, open the song’s options and choose **Preview lyrics**. Fix words and spacing, hide duplicate phrases, or adjust phrase and chart timing in 50 ms steps. Choose **Save for this chart** to keep the edits, size, spacing and placement across profiles. The original chart and scoring notes stay intact. The preview is silent.
+- **Sing a duet.** Open **Lyrics and Stage Mode → Duet display** for stacked lyrics, side-by-side parts or larger solo turns. Side-by-side needs two chart parts and at least 880 pixels of panel width. Narrower panels stack the parts.
+- **Practice a phrase.** Save up to eight marks per chart. With song monitoring on, F7 bookmarks a moment during regular play. In Practice, select a section, then use F6 to choose a mark, F7 to loop, F9 to toggle the count-in and F10 to restore the section. Pitch and entry comparisons for the first two inputs are estimates.
+- **Manage a party.** Save up to 12 named setlists, shuffle the remaining songs or resume the active queue. Press Start at party results to access controller actions. **System and repair → Menu text** offers four sizes from 100% to 175%.
+- **Check microphones.** With song monitoring on, watch for clipping, audio dropouts, possible duplicate inputs and disconnections. Optional pausing after 1.5 seconds offline is off by default. Resume manually once the input returns.
+
+Keep a separate copy of the **Songs** and **Setlists** folders when moving PCs. The settings backup does not include those folders.
+
+All 59 offline suites passed. Local HTTPS upgrade simulations covered v2.12.4 through v2.13.3. Live compilation, installation, rendering, controllers and physical microphone behavior still need Windows verification.
 
 ### v2.13.3 Party results, word-aware lyrics and microphone recovery
 
